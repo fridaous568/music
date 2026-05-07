@@ -1,0 +1,302 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+NO:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:"Poppins", sans-serif;
+    list-style: none;
+}
+
+body{
+    background-image: url(https://cdn.wallpapersafari.com/47/41/u8hMJX.jpg);
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    min-height: 100vh;
+}
+.wrapper{
+    background-color: white;
+    width: 300px;
+    border-radius: 10px;
+}
+
+.head p{
+    text-align: center;
+    font-weight: 700;
+    padding: 5px 15px;
+    font-size: 18px;
+}
+.note{
+    text-align: center;
+    font-size: 10px;
+    padding:5px 25px;
+}
+.plan{
+    background-color: rgb(141, 185, 199, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+    margin: 20px 25px;
+    border-radius: 10px;
+    padding: 10px;
+}
+.plan img{
+    border-radius: 20px;
+}
+.year{
+    display: flex;
+    padding: 5px;
+    gap: 10px;
+}
+li{
+    font-size: 12px;
+    padding-top: 7px;
+    line-height: 0.80;
+}
+.A{
+    font-weight: 600;
+}
+.change{
+    font-size: 12px;
+    font-weight: 600;
+    color:#1E4A84;
+}
+.pay{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    margin: 20px 25px;
+}
+.btn{
+    width: 100%;
+    height: 40px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    background-color:#1E4A84;
+    color: white;
+}
+.cancel{
+    text-align: center;
+    font-size: 11px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+.imgA{
+    width: 100%;
+    height: 150px;
+}
+.top{
+    border:none;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
+/*------------second page--------*/
+.container{
+    border: 1px solid black;
+    display: flex;
+    gap: 20PX;
+    height: 350PX;
+    border-radius: 20px;
+    margin: 40px;
+    width: 550px;
+    background-color: white;
+    border: none;
+    outline: none;
+}
+.box1{
+     border: 1px solid black;
+     border-radius: 20px;
+     width: 50%;
+     background-color:#1E4A84;
+     border: none;
+     outline: none;
+}
+.box1 h3{
+    text-align: center;
+    margin: 20px;
+    color: white;
+    font-weight: 600;
+}
+.check{
+    text-align: center;
+    border: 1px solid;
+    border-radius: 150px;
+    width: 150px;
+    margin: auto;
+    padding: 25px;
+    color: white;
+    border: none;
+    outline: none;
+    background:linear-gradient( rgb(141, 185, 199,0.5),rgb(30, 74, 132,0.9))
+    
+}
+.check p{
+    font-size: 50px;
+    font-weight: 600;
+}
+.check span{
+    color: rgb(255, 255, 255,0.5);
+}
+
+h2{
+    text-align: center;
+    margin: 10px;
+    color: white;
+}
+.great{
+    text-align: center;
+    font-size: 11px;
+    color: white;
+    margin: 0 50px;
+}
+
+.container .box3{
+    display: flex;
+    gap: 70px;
+    font-size: 13px;
+    background-color: rgb(255, 0, 0, 0.3);
+    padding: 10px;
+    margin-right: 5px;
+    border-radius: 10px;
+    margin-top: 10px;
+    height: 40px;
+    font-weight: 600;
+}
+.BoxA{
+    transform: translateY(10%);
+    color: red;
+}
+.boxa{
+     transform: translateY(10%);
+     color: black;
+     font-weight: 600;
+}
+span{
+    color: rgb(0, 0, 0, 0.4)
+}
+.container .box3 i{
+        color: red;
+        transform: translateY(10%);
+        padding-right: 5px;
+        font-size: 16px;
+}
+.container .box4{
+    display: flex;
+    gap: 75px;
+    font-size: 13px;
+    background-color: rgb(255, 255, 0, 0.2);
+    padding: 7px;
+    margin-right: 5px;
+    border-radius: 10px;
+    margin-top: 10px;
+    height: 40px;
+    font-weight: 600;
+}
+.BoxB{
+    transform: translateY(10%);
+    color: rgb(177, 177, 4);
+}
+.boxb{
+     transform: translateY(10%);
+     color: black;
+     font-weight: 600;
+}
+.container .box4 i{
+        color: rgb(177, 177, 4);
+        transform: translateY(10%);
+        padding-right: 10px;
+        font-size: 16px;
+}
+
+.container .box5{
+    display: flex;
+    gap: 80px;
+    font-size: 13px;
+    background-color: green;
+    padding: 7px;
+    margin-right: 5px;
+    border-radius: 10px;
+    margin-top: 10px;
+    height: 50px;
+}
+
+.container .box5{
+    display: flex;
+    gap: 87px;
+    font-size: 13px;
+    background-color: rgb(0, 128, 0, 0.3);
+    padding: 7px;
+    margin-right: 5px;
+    border-radius: 10px;
+    margin-top: 10px;
+    height: 40px;
+    font-weight: 600;
+}
+.BoxC{
+    transform: translateY(10%);
+    color: green;
+}
+.boxc{
+     transform: translateY(20%);
+     color: black;
+     font-weight: 600;
+}
+.container .box5 i{
+        color: green;
+        transform: translateY(20%);
+        padding-right: 5px;
+        font-size: 16px;
+}
+
+
+.container .box6{
+    display: flex;
+    gap: 87px;
+    font-size: 13px;
+    background-color: rgb(138, 43, 226, 0.3);
+    padding: 7px;
+    margin-right: 5px;
+    border-radius: 10px;
+    margin-top: 10px;
+    height: 40px;
+    font-weight: 600;
+}
+.BoxD{
+     transform: translateY(20%);
+     color: #8a2be2;
+     margin-bottom: 10px;
+}
+.boxd{
+     transform: translateY(10%);
+     color: black;
+     font-weight: 600;
+}
+.container .box6 i{
+        font-size: 16px;
+         transform: translateY(10%);
+        padding-right: 5px;
+}
+.head2{
+    margin: 20px;
+}
+.continue{
+    margin: 20px 0;
+    width: 100%
+}
+.continue .btn{
+    border-radius: 20px;
+     background-color:#1E4A84;
+    color: white;
+}
+
